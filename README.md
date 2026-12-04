@@ -4,10 +4,10 @@
 ## 📈 Stats
 <a href="https://github.com/anuraghazra/github-readme-stats">
   <img height="200" align="center"
-       src="https://github-stats-extended.vercel.app/api?username=zhangbird050801&amp;show_icons=true&amp;rank_icon=github&amp;include_all_commits=true" />
+       src="https://github-stats-extended-ebon.vercel.app/api?username=zhangbird050801&amp;show_icons=true&amp;rank_icon=github&amp;include_all_commits=true" />
 </a>
 <a href="https://github.com/anuraghazra/convoychat">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=zhangbird050801&layout=compact&langs_count=8&card_width=320" />
+  <img height=200 align="center" src="https://github-stats-extended-ebon.vercel.app/api/top-langs?username=zhangbird050801&amp;layout=compact&amp;langs_count=8&amp;card_width=320" />
 </a>
 
 ## 🔗 Links
