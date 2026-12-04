@@ -25,13 +25,20 @@ I'm curious about machine learning, AI agents, and building tools that make rese
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" />
 </p>
 
-## GitHub Stats
+## GitHub Stats & Blog
 
 <p align="center">
   <a href="https://github.com/zhangbird050801/github-stats-extended">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended-ebon.vercel.app/api?username=zhangbird050801&amp;show_icons=true&amp;rank_icon=github&amp;include_all_commits=true&amp;theme=github_dark&amp;hide_border=true" />
-      <img src="https://github-stats-extended-ebon.vercel.app/api?username=zhangbird050801&amp;show_icons=true&amp;rank_icon=github&amp;include_all_commits=true&amp;theme=default&amp;hide_border=true" alt="Birdy's GitHub Stats" height="195" />
+      <img src="https://github-stats-extended-ebon.vercel.app/api?username=zhangbird050801&amp;show_icons=true&amp;rank_icon=github&amp;include_all_commits=true&amp;theme=default&amp;hide_border=true" alt="Birdy's GitHub Stats" width="375" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://www.birdyweb.top/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/birdy-blog-dark.svg" />
+      <img src="./assets/birdy-blog-light.svg" alt="Birdy Blog — AI, Linux & Development" width="375" />
     </picture>
   </a>
 </p>
