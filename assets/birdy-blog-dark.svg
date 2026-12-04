@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="157" viewBox="0 0 375 157" role="img" aria-labelledby="title desc">
+  <title id="title">Birdy Blog</title>
+  <desc id="desc">A personal blog about AI, Linux, and software development. Visit birdyweb.top.</desc>
+  <rect x="0.5" y="0.5" width="374" height="156" rx="4.5" fill="#0D1117"/>
+  <g font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif">
+    <g fill="none" stroke="#58A6FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" transform="translate(25 22)">
+      <rect x="0" y="0" width="16" height="19" rx="2"/>
+      <path d="M4 5h8M4 9h8M4 13h5"/>
+    </g>
+    <text x="49" y="36" fill="#58A6FF" font-size="18" font-weight="600">Birdy Blog</text>
+    <rect x="280" y="21" width="69" height="22" rx="11" fill="#182b42"/>
+    <text x="314.5" y="35.5" fill="#58A6FF" font-size="10" font-weight="600" text-anchor="middle">BLOG</text>
+    <text x="25" y="72" fill="#C3D1D9" font-size="14" font-weight="500">A little corner of the web.</text>
+    <text x="25" y="94" fill="#C3D1D9" font-size="14">AI, Linux &amp; development notes.</text>
+    <path d="M25 111h325" stroke="#21262d" stroke-width="1"/>
+    <circle cx="29" cy="132" r="3.5" fill="#58A6FF"/>
+    <text x="40" y="136" fill="#8B949E" font-size="12" font-weight="500">birdyweb.top</text>
+    <path d="M340 137l8-8m-8 0h8v8" fill="none" stroke="#58A6FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
